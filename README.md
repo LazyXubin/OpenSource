@@ -1,6 +1,6 @@
 # OpenSource
 
-Open source shareing、tracking and resolution
+Open source sharing, tracking and resolution
 
 ## Demo project
 
